@@ -287,7 +287,7 @@
     \bfseries\large RESUMO
   \end{center}
   \vspace{10pt}
-  \@studentlist. \textbf{\@title}. \@date. \pageref{LastPage}. Trabalho de Conclusão de Curso – Universidade Federal de Ciência e Inovação do Rio de Janeiro. Rio de Janeiro. Cidade, \@date.\\[1cm]
+  \@studentlist. \textbf{\@title}. \@date. \pageref{LastPage}. Trabalho de Conclusão de Curso – Universidade Federal de Ciência e Inovação do Rio de Janeiro. Rio de Janeiro. Rio de Janeiro, \@date.\\[1cm]
   \thispagestyle{empty}
 }
 {
@@ -306,7 +306,7 @@
   \vspace{10pt}
   \ifdef{\@studentlisten}%
   {\@studentlisten}{\@studentlist}.
-  \textbf{\@englishtitle}. \@date. \pageref{LastPage}. Undergratuade Thesis – Federal University of Science and Innovation of Rio de Janeiro. Rio de Janeiro. City, \@date.\\[1cm]
+  \textbf{\@englishtitle}. \@date. \pageref{LastPage}. Undergratuade Thesis – Federal University of Science and Innovation of Rio de Janeiro. Rio de Janeiro. Rio de Janeiro, \@date.\\[1cm]
   \thispagestyle{empty}
 }
 {
